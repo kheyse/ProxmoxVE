@@ -603,6 +603,20 @@ Exercise vigilance regarding copycat or coat-tailing sites that seek to exploit 
 
 </details>
 
+## 2026-12-14
+
+### 🚀 Updated Scripts
+
+  - #### 🐞 Bug Fixes
+
+    - karakeep: bump Node.js from 24 to 26 [@github-actions](https://github.com/apps/github-actions) ([#19419](https://github.com/community-scripts/ProxmoxVE/pull/19419))
+    - tubearchivist: bump Node.js from 24 to 26 [@github-actions](https://github.com/apps/github-actions) ([#19421](https://github.com/community-scripts/ProxmoxVE/pull/19421))
+    - langfuse: bump Node.js from 24 to 26 [@github-actions](https://github.com/apps/github-actions) ([#19420](https://github.com/community-scripts/ProxmoxVE/pull/19420))
+
+  - #### 🔧 Refactor
+
+    - firefly: Update firefly php dependency [@SeDi343](https://github.com/SeDi343) ([#19435](https://github.com/community-scripts/ProxmoxVE/pull/19435))
+
 ## 2026-12-13
 
 ### 🆕 New Scripts
